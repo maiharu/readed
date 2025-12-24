@@ -4,8 +4,9 @@ import { defineConfig } from 'wxt';
 export default defineConfig({
   modules: ['@wxt-dev/module-vue'],
   manifest: {
-    name: 'DeepRead',
-    version: '1.0 beta',
+    name: 'DeepRead beta',
+    description: 'deepread beta',
+    version_name: '1.0 beta',
     permissions: [
       'sidePanel',
       'contextMenus',
