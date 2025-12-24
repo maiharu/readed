@@ -5,6 +5,7 @@ export default defineConfig({
   modules: ['@wxt-dev/module-vue'],
   manifest: {
     name: 'DeepRead',
+    version: '1.0 beta',
     permissions: [
       'sidePanel',
       'contextMenus',
